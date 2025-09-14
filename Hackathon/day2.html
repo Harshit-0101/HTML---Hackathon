@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center><h1>What is HTML</h1></center>
+    <hr>
+    <center>
+    <table border="1px">
+        <caption>HTML Learning Contents</caption>
+        <tr>
+            <th>sno.</th>
+            <th>Content's</th>
+            <th>Link's</th>
+        </tr>
+        <tr>
+            <td>1.</td>
+            <td>Introduction TO Web Development, Internet Working</td>
+            <td><a href="./day1.html">Day-1</a></td>
+        </tr>
+        <!-- <tr>
+            <td>2.</td>
+            <td>What is HTML?,Heading,Paragraph,Anchor,Image Tags</td>
+            <td><a href="./day2.html">Day-2</a></td>
+        </tr> -->
+        <tr>
+            <td>2.</td>
+            <td>Nested Lists&Tables</td>
+            <td><a href="./day3.html">Day-3</a></td>
+        </tr>
+        <tr>
+            <td>3.</td>
+            <td>Html Boilerplate, File Path, Div, Class, ID</td>
+            <td><a href="./day4.html">Day-4</a></td>
+        </tr>
+        <tr>
+            <td>4.</td>
+            <td>HTML Forms</td>
+            <td><a href="./day5.html">Day-5</a></td>
+        </tr>
+        <tr>
+            <td>5.</td>
+            <td>Media Tag, Multi Page Website, Deploy Project</td>
+            <td><a href="./day6.html">Day-6</a></td>
+        </tr>
+        <tr>
+            <td colspan="3"> <center><a href="./index.html">HomePage</a> </center></td>
+            
+        </tr>
+    </table>
+    </center>
+    <hr>
+    <h2>~ What is HTML | Heading | Paragraph | Anchor tag | Image element:- </h2>
+   <center> <iframe width="560" height="315" src="https://www.youtube.com/embed/GkZN_-HMCJ8?si=vXYQeMjteOvgDw3l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+    <hr>
+   <h1>Notes(Day-2):-</h1>
+   <center><h2>~ HTML:Hyper Text Markup Language ~</h2></center>
+    <center><img height="200px" width="400px" src="./Screenshot 2025-09-14 100734.png" alt="img"></center>
+    <p>HTML stands for HyperText Markup Language. It is the standard language used to create and structure the content of a webpage.</p>
+    <ul>
+        <li>HyperText: This refers to the ability to create links that connect web pages to one another, making the web a connected "web" of information.</li><br>
+        <li>Markup Language: This means you use "tags" to surround your content, giving that content meaning and structure. You are "marking up" a plain text document.</li>
+    </ul>
+    <hr>
+    <p>First Website: </p>
+    <a target="_blank" href="https://info.cern.ch/hypertext/WWW/TheProject.html">Click Me🥇</a>
+    <hr>
+    <h2>Install Required Software:</h2>
+    <ol><br>
+        <li>Install Visual Studio Code
+            <p>This is a free piece of software from Microsoft that you will use to write your code.</p>
+            <a target="_blank" href="https://code.visualstudio.com/">VS Code</a>
+        </li><br>
+        <li> Install Visual Studio Code Extensions
+            <ul><br>
+            <li>Live Preview</li><br>
+            <li>Prettier</li><br>
+            <li>Live Server</li><br>
+        </ul>
+        </li>
+    </ol>
+    <ol>
+        <li>The Heading (h1 to h6)
+            <p>What it is: Headings are tags used to define titles and subtitles on your page. They are crucial for creating a logical hierarchy and outline for your content.</p>
+            <img height="300px" src="./Screenshot 2025-09-14 101736.png" alt="img">
+            <ul><br>
+                <li>h1: The most important heading, typically used only once per page for the main title.</li><br>
+                <li>h2: A major section heading.</li><br>
+                <li>h3: A sub-section heading under an h2</li><br>
+                <li>...and so on, down to h6, the least important heading.</li><br>
+            </ul>
+            <p>~ The Purpose: To structure your document in a way that is understandable to both humans and machines (like search engines and screen readers). It is not just for making text big; it is for giving the text structural importance.</p>
+        </li><br>
+
+        <li>The Paragraph (p)
+            <p>What it is: The paragraph tag is the most common tag you'll use. It's for grouping sentences and blocks of text together.</p>
+            <p>The Tag: p</p>
+            <p>The Purpose: To define a distinct paragraph of text. Browsers automatically add a little bit of space before and after a p element, separating it from other content. You should not use multiple line breaks; you should use multiple p tags.</p><br>
+            <img height="300px" src="./Screenshot 2025-09-14 102229.png" alt="img">
+        </li><br>
+        <li>HTML Horizontal Rules
+            <p>~ The hr tag defines a thematic break in an HTML page, and is most often displayed as a horizontal rule.</p>
+            <p>~ The hr element is used to separate content (or define a change) in an HTML page:</p><br>
+            <img height="300px" src="./Screenshot 2025-09-14 102424.png" alt="img">
+        </li><br>
+        <li>The Line Break Tag: br
+            <p>This tag tells the browser, "Stop writing on this line and immediately start on the next one." It's like hitting the Enter key once in a poem or an address.</p>
+            <ul>
+                <li>Purpose: Creates a single line break.</li><br>
+                <li>Example:codeHtml</li><br>
+                <li>List</li><br>
+            </ul>
+            <img height="300px" src="./Screenshot 2025-09-14 102659.png" alt="img">
+        </li><br>
+        <li>List Elements (ul, ol, li)
+            <p>What it is: These tags are used to create lists. This is a perfect example of nesting.</p>
+            <p>The Tags:</p>
+            <ul>
+                <li>ul: An Unordered List. It creates a bulleted list.</li>
+                <li>ol: An Ordered List. It creates a numbered list.</li>
+                <li>li: A List Item. Each item in either type of list must be wrapped in an li tag.</li>
+            </ul>
+            <p>~ The Purpose: To group related items together in a list format.</p>
+            <p>Example (Nesting in action):</p>
+            <p>~ The li elements are nested as children inside </p>
+            <p>~ the ul parent.</p>
+            <img height="300px" src="./Screenshot 2025-09-14 103105.png" alt="img">
+        </li><br>
+
+        <li>he Anchor Tag (a)
+            <p>~ What it is: The Anchor tag is what makes the web "hypertext." It is used to create a hyperlink to another webpage, a file, or a location within the same page.</p>
+            <p>~ The Tag: a ~</p>
+            <p>~ The Purpose: To make text (or an image) clickable, allowing users to navigate. It requires an attribute called href (hypertext reference) to specify the destination URL.</p>
+            <img height="300px" width="1000px" src="./Screenshot 2025-09-14 103346.png" alt="img">
+        </li><br>
+
+        <li> The Image Tag (img)
+            <p>What it is: The Image tag is a self-closing tag used to embed an image onto your page.</p>
+            <p>The Tag: <img></p>
+            <p>The Purpose: To display a visual image. It requires two main attributes:</p>
+            <ul><br>
+                <li>src (source): The path or URL to the image file. This is mandatory.</li><br>
+                <li>alt (alternative text): A description of the image. This is vital for accessibility (screen readers for the visually impaired will read this out) and for when the image fails to load.</li><br>
+            </ul><br>
+            <img height="300px" src="./Screenshot 2025-09-14 103813.png" alt="img">
+        </li><br>
+    </ol>
+    <hr>
+    <center><a href="./day3.html">Next Page</a></center>
+</body>
+</html>

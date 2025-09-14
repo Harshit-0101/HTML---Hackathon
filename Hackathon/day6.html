@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <hr>
+
+</head>
+<body>
+    <center>
+    <h1>HTML MEDIA</h1>
+    <table border="1px">
+        <caption>HTML Learning Contents</caption>
+        <tr>
+            <th>sno.</th>
+            <th>Content's</th>
+            <th>Link's</th>
+        </tr>
+        <tr>
+            <td>1.</td>
+            <td>Introduction TO Web Development, Internet Working</td>
+            <td><a href="./day1.html">Day-1</a></td>
+        </tr>
+        <tr>
+            <td>2.</td>
+            <td>What is HTML?,Heading,Paragraph,Anchor,Image Tags</td>
+            <td><a href="./day2.html">Day-2</a></td>
+        </tr>
+        <tr>
+            <td>3.</td>
+            <td>Nested Lists&Tables</td>
+            <td><a href="./day3.html">Day-3</a></td>
+        </tr>
+        <tr>
+            <td>4.</td>
+            <td>Html Boilerplate, File Path, Div, Class, ID</td>
+            <td><a href="./day4.html">Day-4</a></td>
+        </tr>
+        <tr>
+            <td>5.</td>
+            <td>HTML Forms</td>
+            <td><a href="./day5.html">Day-5</a></td>
+        </tr>
+        <!-- <tr>
+            <td>6.</td>
+            <td>Media Tag, Multi Page Website, Deploy Project</td>
+            <td><a href="./day6.html">Day-6</a></td>
+        </tr>
+        <tr> -->
+            <td colspan="3"> <center><a href="./index.html">HomePage</a> </center></td>
+            
+        </tr>
+    </table>
+    </center>
+    <hr>
+    <h2>~ Deploy Your First Project | Media Tag | Multi Page Website:- </h2>
+    <center><iframe width="560" height="315" src="https://www.youtube.com/embed/NGYp1zCBthk?si=nOQCFyWtOQP3oqs1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+    <hr>
+    <h1>Notes(Day-6):-</h1>
+    <center><h2>~ HTML MEDIA ~</h2></center>
+    <h3>First Principle: The Web is More Than Text and Images</h3>
+    <p>The fundamental truth is that a webpage should be able to deliver any kind of content, not just static text and pictures. For years, this was a major problem. To play a video or audio file, browsers had to rely on third-party plugins like Adobe Flash, QuickTime, or Silverlight. This was inefficient, insecure, and inconsistent across different computers.</p>
+    <h3>The Core Problem</h3>
+    <p>How can we embed video and audio into a webpage in a standardized, native, and plugin-free way? We need a universal system that works on every modern browser, from a desktop PC to a mobile phone, without requiring the user to install anything extra.</p>
+    <h3>The Logical Solution: The HTML5 video> and audio> Tags</h3>
+    <p>The solution was to create dedicated HTML tags whose sole purpose is to embed and control media.</p>
+    <hr>
+    <h3>Part 1: The Basics - Getting a Video on the Page</h3>
+    <p>The star of the show is the video tag. At its simplest, it just needs to know the source of the video file.</p>
+        <p>code Html</p>
+        <p>downloadcontent_copy</p>
+        <p>expand_less</p>
+        <img src="./Screenshot 2025-09-14 144630.png" alt="img">
+        <p>The Problem We Immediately Face: If you put this on a page, you'll just see the first frame of the video as a static image. You can't play it, pause it, or change the volume. It's not a video player; it's just a video frame.</p>
+        <p>The Solution: We need to add player controls. The browser has a beautiful set of default controls built-in, and we can turn them on with a simple attribute.</p>
+        <p>The controls Attribute: The Magic Switch</p>
+        <p>The controls attribute is a boolean attribute. You don't need to set it to a value (controls="true" is unnecessary); its mere presence turns the feature on.</p>
+        <p>code Html</p>
+        <p>downloadcontent_copy</p>
+     <p>expand_less</p>
+     <p>IGNORE_WHEN_COPYING_START</p>
+     <p>IGNORE_WHEN_COPYING_END</p>
+     <img src="./Screenshot 2025-09-14 144832.png" alt="img">
+     <p>Result: You now have a fully functional video player on your page, complete with a play/pause button, a timeline scrubber, volume controls, and a fullscreen option. This is the simplest, most effective way to embed a video.</p>
+     <hr>
+     <h3>Part 2: Intermediate - Gaining More Control with Attributes</h3>
+     <p>Now that we have a player, how do we control its behavior and appearance? We use attributes.</p>
+     <ul>
+        <li>width and height: Just like with an <img> tag, you can set the dimensions of the player. code Html
+        <p>downloadcontent_copy</p>
+        <p>expand_less</p>
+        <p>IGNORE_WHEN_COPYING_START</p>
+        <p>IGNORE_WHEN_COPYING_END</p>
+        <img src="./Screenshot 2025-09-14 145151.png" alt="img">    
+    </li><br>
+        <li>autoplay: This attribute will make the video start playing as soon as the page loads. code Html
+            <p>CRITICAL CAVEAT: Modern browsers (Chrome, Safari, Firefox) will block autoplay with sound because it's a terrible user experience. To make autoplay work, you almost always have to add the muted attribute as well.</p>
+            <p>downloadcontent_copy</p>
+            <p>expand_less</p>
+            <p>IGNORE_WHEN_COPYING_START</p>
+            <p>IGNORE_WHEN_COPYING_END</p>
+            <img src="./Screenshot 2025-09-14 145336.png" alt="img">
+        </li><br>
+        <li>loop: Makes the video automatically restart from the beginning when it finishes. Great for background videos.</li><br>
+        <li>poster: This is a fantastic feature for user experience. It specifies an image to display before the video is played, just like a YouTube thumbnail. code Html
+            <p>downloadcontent_copy</p>
+            <p>expand_less</p>
+           <p>IGNORE_WHEN_COPYING_START</p>            
+           <p>IGNORE_WHEN_COPYING_END</p>
+           <img src="./Screenshot 2025-09-14 145518.png" alt="img">
+        </li><br>
+     </ul>
+     <hr>
+     <h3>Part 3: The audio Tag</h3>
+     <p>The good news is that the <audio> tag works almost identically to the <video> tag, just without the visual component.</p>
+        <p>The Problem: How do we embed a sound file (like a song or a podcast) with player controls?</p>
+        <p>The Solution: Use the <audio> tag with the controls attribute.</p>
+            <p>code Html</p>
+            <p>downloadcontent_copy</p>
+            <p>expand_less</p>
+            <p>IGNORE_WHEN_COPYING_START</p>
+            <p>IGNORE_WHEN_COPYING_END</p>
+            <img src="./Screenshot 2025-09-14 145720.png" alt="img">
+            <p>Result: A clean audio player with play/pause, a timeline, and volume controls. It uses the same attributes like autoplay, loop, and muted.</p>
+            <hr>
+           <h3>Part 4: Advanced & Professional - Solving Real-World Problems</h3>
+           <p>This is where we move from just making a player work to making it work for everyone, on every browser.</p>
+           <h3Problem #1: Not all browsers support the same video formats.</h3>
+            <p>Chrome might prefer the modern .webm format, while Safari on an iPhone might only support .mp4. If you only provide one src, some of your users won't be able to see your video.</p>
+            <p>The Solution: The source Element</p>
+            <p>Instead of putting the src on the <video> tag itself, you can provide multiple formats inside the tag using the <source> element. The browser will go down the list and play the first one it supports.</p>
+                <p>code Html</p>
+                <p>downloadcontent_copy</p>
+                <p>expand_less</p>
+                <p>IGNORE_WHEN_COPYING_START</p>
+                <p>IGNORE_WHEN_COPYING_END</p>
+      <img src="./Screenshot 2025-09-14 150013.png" alt="img">
+      <p>This is the robust, professional way to embed media. The type attribute tells the browser what kind of file it is so it doesn't have to waste time downloading a file it can't play.</p>
+      <h3>Problem #2: Your video is not accessible.</h3>
+      <p>Users who are deaf or hard of hearing can't understand your video. Users in a noisy environment (or a quiet office) can't listen to the audio. Users speaking another language won't understand it.</p>
+      <p>The Solution: The track Element</p>
+      <p>The track element allows you to add timed text tracks, such as subtitles or captions. It's a self-closing tag that points to a special text file, usually in WebVTT (.vtt) format.</p>
+
+      <p>code Html</p>
+      <p>downloadcontent_copy</p>
+      <p>expand_less</p>
+      <p>IGNORE_WHEN_COPYING_START</p>
+      <p>IGNORE_WHEN_COPYING_END</p>
+      <img src="./Screenshot 2025-09-14 150245.png" alt="img">
+      <p>Breakdown:</p>
+      <ul>
+        <li>src: Path to the .vtt file.</li><br>
+        <li>kind: The type of track. The most common are:
+            <ul><br>
+                <li>captions: A direct transcription of the dialogue and important sounds, for users who can't hear the audio.</li><br>
+                <li>subtitles: A translation of the dialogue into another language.</li><br>
+                <li>descriptions: A separate audio description for visually impaired users.</li><br>
+            </ul>
+        </li><br>
+        <li>srclang: The language of the track file (e.g., "en" for English).</li><br>
+        <li>label: The name that appears in the video player's captions menu.</li><br>
+      </ul>
+      <p>This makes your video accessible to a much wider audience and is a critical part of professional web development.</p>
+      <br>
+      <h3>The Robust & Professional Method (source)</h3>
+      <p>codeHtml</p>
+      <img src="./Screenshot 2025-09-14 150806.png" alt="img">
+      <p>This method's primary purpose is to ensure maximum browser compatibility.</p>
+      <p>The First Principle: Not all web browsers support the same video file formats.</p>
+      <ul>
+        <li>.mp4 (H.264 codec): This is the most widely supported format today. Almost all modern browsers can play it.</li><br>
+        <li>.webm (VP8/VP9 codec): This is an open-source format heavily promoted by Google. It has excellent support in Chrome and Firefox.</li><br>
+        <li>.ogg (Theora codec): This was an older open-source alternative, more popular before .webm took over.</li><br>
+      </ul>
+      <p>How It Works (The Logic):</p>
+      <p>This code gives the browser a list of options. The browser will read this list from top to bottom and play the very first video format it understands.</p>
+      <ol>
+        <li>The browser first sees <source src="movie.mp4" ...>. It asks itself, "Can I play MP4 video?"
+        <ul><br>
+            <li>If the answer is YES, it loads movie.mp4, plays it, and completely ignores the rest of the <source> tags.</li> <br>
+            <liIf the answer is NO, it moves to the next option.</li><br>
+        </ul>
+        </li><br>
+        <li>The browser then sees source src="movie.ogg" ...>. It asks, "Okay, can I play Ogg video?"
+            <ul><br>
+                <li>If the answer is YES, it loads movie.ogg and plays it.</li><br>
+                <li>If the answer is NO, it has no other options.</li><br>
+            </ul>
+        </li><br>
+      </ol>
+      <p>The Fallback Text:</p>
+      <p>The text "Your browser does not support the video tag." is the final fallback. It will only be displayed if the user is on an extremely old browser (like Internet Explorer 8) that doesn't even recognize what the video tag is.</p>
+      <h3>In Summary (Example 1):</h3>
+      <ul>
+        <li>Pros: The most reliable and professional way to embed video. It provides multiple formats to ensure your video will play for the largest possible audience across different browsers and devices.</li><br>
+        <li>Cons: Requires you to have your video file encoded in multiple formats, which takes extra work.</li><br>
+      </ul>
+      <hr>
+      <h3>Example 2: The Simple & Direct Method (src attribute)</h3>
+      <p>codeHtml</p>
+      <img src="./Screenshot 2025-09-14 151906.png" alt="img">
+      <p>This method's primary purpose is simplicity and directness.</p>
+      <p>How It Works (The Logic):</p>
+      <p>This code gives the browser a single, direct command: "Play the file a.mp4." There are no other options.</p>
+      <ul>
+        <li>
+The browser sees the src attribute and asks itself, "Can I play MP4 video?"
+ <ul><br>
+    <li>If the answer is YES, it loads a.mp4 and plays it.</li><br>
+    <li>If the answer is NO, the video simply will not play. The user will likely see an error message or a black box.</li><br>
+ </ul>
+        </li><br>
+      </ul>
+      <p>In Summary (Example 2):</p>
+      <ul>
+        <li>Pros: Very simple to write and easy to read. You only need one video file.</li><br>
+        <li>Cons: It's an "all or nothing" approach. If the user's browser doesn't support the .mp4 format for some reason, the video fails completely. There is no fallback option.</li><br>
+      </ul>
+      <hr>
+      <h3>Comparison Table</h3>
+      <table border="1px">
+       <tr>
+        <th>Feature</th>
+        <th>Example 1 (source Method)</th>
+        <th>Example 2 (src Method)</th>
+       </tr>
+       <tr>
+        <td>Browser Compatibility</td>
+        <td>Excellent. Provides multiple formats as fallbacks.</td>
+        <td>Good, but not guaranteed. Relies on a single format.</td>
+       </tr>
+       <tr>
+        <td>Flexibility</td>
+        <td>High. You can list many different formats.</td>
+        <td>Low. Only one format is possible.</td>
+       </tr>
+       <tr>
+        <td>Simplicity</td>
+        <td>More complex. Requires multiple lines and files.</td>
+        <td>Very simple. Requires only one line.</td>
+       </tr>
+       <tr>
+        <td>Fallback for Old Browsers</td>
+        <td>Excellent. Provides custom text if the video tag fails.</td>
+        <td>None.</td>
+       </tr>
+       <tr>
+        <td>Best Use Case</td>
+        <td>Public-facing websites where you need to support all users.</td>
+        <td>Quick tests, internal projects, or when you are 100% certain your target audience supports your one format.</td>
+       </tr>
+      </table>
+      <h3>Conclusion: Which One Should You Use?</h3>
+      <p>For any serious, public website, you should always prefer the first method using the <source> element. It is the industry best practice.</p>
+      <p>However, since .mp4 has become so universally supported in the last few years, many developers now take the shortcut and use the second, simpler method for convenience, especially for internal or less critical projects. But they are accepting the small risk that it might not work for every single user.</p>
+      <br>
+      <h3>The Two Ways to Create the Copyright Symbol ©</h3>
+      <p>You can use either the entity name or the entity number. Both produce the exact same result. The entity name is generally easier to remember.</p>
+      <h3>Using the Entity Name (Recommended)</h3>
+      <p>This is the most common and readable method.</p>
+      <p>Code: &copy;</p>
+      <p>Example Usage in a Footer:</p>
+      <p>codeHtml</p>
+      <img src="./Screenshot 2025-09-14 153029.png" alt="img">
+      <p>How it renders in the browser:</p>
+      <p>Copyright © 2024 My Awesome Website. All Rights Reserved.</p>
+      <hr>
+      <h3>Using the Entity Number</h3>
+      <p>This method uses the character's numerical code. It works just as well but is less descriptive.</p>
+      <p>Code: &#169;</p>
+      <p>Example Usage:</p>
+      <p>codeHtml</p>
+      <img src="./Screenshot 2025-09-14 153256.png" alt="img">
+      <p>How it renders in the browser:</p>
+      <p>Copyright © 2024 My Awesome Website. All Rights Reserved.</p>
+                <hr>
+    <center><a href="./index.html">Home Page</a></center>
+    
+</body>
+</html>
